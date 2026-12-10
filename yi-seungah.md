@@ -25,3 +25,11 @@ Of Frank’s three narrative types, I think the story of Ruby and her family in 
 <img src="./yi-seungah.png" alt="따뜻한 조명 아래 소녀가 노래하며 수화를 하고 있다. 객석의 가족 세 명은 미소를 지으며 소녀를 바라보고 있다." style="width:50%;" />
 
 프랭크의 세 가지 유형 가운데 탐구 서사에 가깝지 않을까 싶다. 버클리 음대 오디션에서 루비는 객석의 가족을 발견하고 「Both Sides, Now」를 부르며 가사 내용을 수어로도 전한다. 그동안 가족을 위해 다른 이들의 말을 통역해 온 루비가 이 장면에서는 수어로 자신의 마음을 들려준다는 사실이 인상 깊었다. 가족도 그 노래를 함께 경험하면서 루비에게 음악이 어떤 의미인지 조금 더 이해하게 된다는 점에서, 이 장면은 서로를 새로이 알아 가는 과정을 보여 준다.
+
+## My Funeral Music
+
+I would love for [“Remember Me (Reunion)”](https://www.youtube.com/watch?v=A0azOIk0Kvg) from *Coco* to be played at my funeral. I think of Coco, in that moment, quietly joining in with Miguel to sing. Listening to her sing the song her father sang to her when she was a child gives me peace that in some way, after we’re gone, we remain inside those we loved. I hope one day, the next time my family and friends hear or think of this song, they can also think of me.
+
+## 내 장례식에서 틀고 싶은 노래
+
+내 장례식에는 영화 《코코》의 [「Remember Me (Reunion)」](https://www.youtube.com/watch?v=A0azOIk0Kvg)가 들렸으면 좋겠다. 이 곡에서 가장 기억에 남는 장면은 미겔이 부르는 노래에 코코가 조용히 따라 부르기 시작하는 부분이다. 아주 오래 전 아버지가 불렀던 노래를 딸이 이어 부르는 것을 보면서, 누군가가 사라진 후에도 그와 공유했던 무엇인가가 내 속에 남아 있다고 생각한다. 내가 사라진 후에도 가족이나 친구들이 갑자기 이 노래를 흥얼거리면서, 잠깐 나와 함께 노래하는 듯한 느낌이 들었으면 좋겠다.
